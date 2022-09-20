@@ -1,7 +1,7 @@
 # Welcome to the DMX Core Utility wiki!
 
 This application is a robust test tool that allow you to transmit patterns using sACN/E1.31 over your local network. It has built-in patterns that you can quickly switch between to test your DMX and pixel controller hardware.
-Compatible with any hardware that can receive sACN data, for example the great controllers from [DMXking home page](http://dmxking.com/) and other manufacturers.
+Compatible with any hardware that can receive sACN data, for example the great controllers from [DMXking](http://dmxking.com/) and other manufacturers.
 
 ## Features
 * Transmitter with built-in patterns for both DMX light fixtures and pixels
